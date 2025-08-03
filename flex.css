@@ -1,0 +1,231 @@
+/* *{
+    margin: 0;
+    padding: 0;
+    background-color: red;
+}
+.main{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    background-color: rgb(0, 0, 0);
+}
+.child1{
+    background-color: green;
+    width: 18%;
+    flex-grow: 1;
+    padding: 10px;
+    order: 5;
+}
+.child2{
+    background-color: orange;
+    width: 18%;
+    flex-grow: 1;
+        padding: 10px;
+
+    order: 4;
+}
+.child3{
+    background-color: purple;
+    width: 18%;
+        flex-grow: 1;
+            padding: 10px;
+
+    order: 2;
+
+}
+.child4{
+    background-color: blue;
+    width: 18%;
+    flex-grow: 1;
+        padding: 10px;
+
+    order: 3;
+}
+.child5{
+    background-color: aqua;
+    width: 18%;
+    flex-grow: 1;
+        padding: 10px;
+
+    order: 1;
+}
+
+.maincard{
+    display: flex;
+    justify-content: center;
+    gap: 5px;
+}
+.childcard1{
+    box-shadow: 0px 0px 10px 0px rgb(245, 245, 245);
+    width: 300px;
+    background-color: green;
+}
+.childcard2{
+    box-shadow: 0px 0px 10px 0px rgb(245, 245, 245);
+        width: 300px;
+
+}
+.black{
+    background-color: black;
+}
+.content{
+    padding: 20px;
+}
+.outline{
+    background-color: transparent;
+    border: none;
+    border: 1px solid brown;
+    padding: 10px 30px;
+    border-radius: 50px;
+    margin-top: 10px;
+}
+.mt{
+    margin-top: 10px;
+}
+.outline1{
+    background-color: brown;
+    border: none;
+    color: white;
+    padding: 10px 30px;
+    border-radius: 50px;
+    margin-top: 10px;
+}
+.pricemain{
+    display: flex;
+    gap: 20px;
+    padding: 10px 0px;
+} */
+
+/* Position is advanced of margin. */
+
+/* Position -> relative,absolute,fixed and sticky. static */
+/* *{
+    margin: 0;
+    padding: 0;
+} */
+.mainbox{
+    /* background-color: red; */
+    /* position: relative; */
+}
+.box-1{
+    width: 100px;
+    height: 100px;
+    background-color: orange;
+}
+.box-2{
+    width: 100px;
+    height: 100px;
+    background-color: green;
+    /* position: absolute;
+    top: 0; */
+    /* position: fixed;
+    top: 10px; */
+    /* position: absolute;
+    top: 10px; */
+    /* left: 100px; */
+}
+.box-3{
+    width: 100px;
+    height: 100px;
+    background-color:  blue;
+}
+.box-4{
+    width: 100px;
+    height: 100px;
+    /* color therory -> declare in three ways -> name,hexa, rgb */
+    /* hex value - 0 to f -> #6digits ->0,1,2,3,4,5,6,7,8,9,10-a,11-b,12-c,13-d,14-e,15-f */
+    /* rgb -> 0 to 255 */
+    /* background-color: #000000; */
+    /* background-color: rgba(0, 0, 0, 1); */
+    position: relative;
+    animation-name: purplebox;
+    animation-duration: 5s;
+    animation-iteration-count: infinite;
+    animation-delay: 2s;
+    animation-direction: alternate;
+}
+.box-5{
+    width: 100px;
+    height: 100px;
+    background-color: brown;
+}
+
+/* Animation can be done in two ways -> fromto and diagonal directions. */
+@keyframes purplebox {
+    /* from{
+        top: 0;
+        left: 0;
+    }
+    to{
+        top: 0;
+        left: 500px;
+    } */
+     /* 0%{
+        top: 0;
+        left: 0;
+     }
+     25%{
+        top: 0;
+        left: 500px;
+     }
+     50%{
+        top: 200px;
+        left: 500px;
+     }
+     75%{
+        top: 200px;
+        left: 0;
+     }
+     100%{
+        top: 0;
+        left: 0;
+     } */
+}
+
+
+/* ::selection{
+    background-color: green;
+     color: black;
+}
+.Position:hover{
+    background-color: green;
+} */
+
+/* .Position::after{
+    content: 'ela';
+} */
+/* .Position::before{
+    content: 'ela';
+} */
+/* .Position:hover::after{
+    content: '\261E';
+    color: green;
+    font-size: 60px;
+} */
+
+/* .Position:hover::before{
+    content: '\261E';
+    color: green;
+    font-size: 60px;
+} */
+
+/* .Position::first-line{
+    background-color: green;
+    color: black;
+} */
+
+/* .Position::first-letter{
+    color: black;
+    font-size: 60px;
+} */
+/* .one li::marker{
+    content: '\261E';
+    font-size: 20px;
+    color: red;
+}
+
+.two li::marker{
+    content: '\2618';
+    font-size: 20px;
+    color: red;
+} */

@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>AJAX File</h1>
+    <p id="display"></p>
+    <!-- AJAX -> Asynchronous Javascript and XML -->
+    <!-- .txt, .xml ,.json -->
+    <script>
+        let display = document.getElementById("display");
+        let httpcreate = new XMLHttpRequest();
+        httpcreate.open("GET", "details.json")
+        // httpcreate.open("GET","details.json");
+        httpcreate.onload = function executefile(params) {
+            let codesremove = JSON.parse(this.responseText);
+            console.log(codesremove);
+            // display.innerText = "Myname:"+codesremove.myname+" Myage:"+codesremove.age+" Myrole: "+codesremove.role            
+            display.innerText= `Myname: ${codesremove.myname} Myage: ${codesremove.age} Role: ${codesremove.role}`
+        }
+        httpcreate.send();
+    </script>
+</body>
+</html>
